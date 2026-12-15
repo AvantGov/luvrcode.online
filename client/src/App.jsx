@@ -5,46 +5,72 @@ import MediaLink from './components/MediaLink';
 // css
 import './index.css'
 
+// data 
+const urls = {
+  apple: 'https://music.apple.com/us/album/intimate-advance-ep/6844295143',
+  spotify: 'https://open.spotify.com/artist/0B0Qy07M47jOFvMqQIZ6Wx?si=3pAvuE_bS6Odg_JTVzh5zA',
+  soundcloud: 'https://soundcloud.com/luvrcode',
+  tidal: 'https://tidal.com/album/585968110/u',
+  deezer: 'https://www.deezer.com/us/album/1164678782',
+  youtube: 'https://www.youtube.com/watch?v=dUyxrUjuQp8&list=OLAK5uy_mQ8Vl2bj4hgX_Z37psbgKMRJZ_NqrsV-E&index=2',
+};
+
 function App() {
 
   return (
-    <div className='w-screen h-screen flex flex-col items-center justify-center bg-[url("/background.JPG")] bg-cover bg-center'>
+    <div className='w-screen h-screen flex flex-col items-center justify-center bg-[url("/background.JPG")] bg-cover bg-center font-mono'>
 
-        <div className='w-full h-full backdrop-blur-sm'>
-          <div className='flex flex-col items-center w-full p-20'>
+        <div className='no-scrollbar w-full h-full backdrop-blur-xs overflow-x-scroll'>
+          
+          <div className='flex flex-col items-center w-full'>
             <img 
               src='./luvrcode_logo_option1_pixels.png'
               className='w-125 animate-pulse' 
             />
           </div>
-          <div className='w-full h-auto grid grid-cols-2 gap-y-2'>
+
+          <div className='w-full grid grid-cols-1 lg:grid-cols-2 space-y-8 pb-16'>
+
             <MediaLink props={{
-              url: 'https://google.com',
+              url: urls.apple,
               name: 'Apple Music',
               image: './icons/svg/applemusic.svg'
             }} />
+
             <MediaLink props={{
-              url: 'https://google.com',
+              url: urls.spotify,
               name: 'Spotify',
               image: './icons/svg/spotify.svg'
             }} />
+
             <MediaLink props={{
-              url: 'https://google.com',
+              url: urls.youtube,
+              name: 'YouTube',
+              image: './icons/svg/youtube.svg'
+            }} />
+
+            <MediaLink props={{
+              url: urls.soundcloud,
               name: 'SoundCloud',
               image: './icons/svg/soundcloud.svg'
             }} />
+
             <MediaLink props={{
-              url: 'https://google.com',
+              url: urls.deezer,
               name: 'Deezer',
               image: './icons/svg/deezer.svg'
             }} />
+
             <MediaLink props={{
-              url: 'https://google.com',
+              url: urls.tidal,
               name: 'TIDAL',
               image: './icons/svg/tidal.svg'
             }} />
+
           </div>
+
         </div>
+
     </div>
   )
 }
