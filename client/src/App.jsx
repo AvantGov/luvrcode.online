@@ -25,7 +25,9 @@ function App() {
           <div className='flex flex-col items-center w-full'>
             <img 
               src='./luvrcode_logo_option1_pixels.png'
-              className='w-125 animate-pulse' 
+              className='w-125 animate-pulse'
+              fetchPriority="high" 
+              decoding="sync" 
             />
           </div>
 
