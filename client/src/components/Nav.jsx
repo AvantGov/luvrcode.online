@@ -3,7 +3,7 @@
 const Nav = () => {
 
     return (
-        <div className="w-full p-4 fixed top-0 flex items-center justify-between bg-gray-800/25">
+        <div className="w-full p-4 fixed top-0 flex items-center justify-between bg-gray-800/50 bg-blur-xl">
             <img
                 src="./favicon.png"
                 className="w-10 h-auto"
